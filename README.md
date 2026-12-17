@@ -1,4 +1,4 @@
-# BS Minimax Tools
+# Bone-Studio Minimax Tools
 
 Custom nodes that make **MiniMax H3** comfortable to use locally in ComfyUI, for H3 video (FL2VA and Ref2VA)
 and for **H3-Image**.
@@ -24,7 +24,7 @@ A Bone-Studio tool. 42 nodes in the menus, no extra Python dependencies.
 | NKD nodes | Timeline, guides, AV latent, masks, crop and stitch, temporal crop and stitch, sigma curves |
 | [ComfyUI-KJNodes](https://github.com/kijai/ComfyUI-KJNodes) | Memory helpers, `MiniMax H3 Prompt Weight` (optional backend of `H3 Image Encode`) |
 | [RES4LYF](https://github.com/ClownsharkBatwing/RES4LYF) | The ClownsharK samplers of the H3-Image studio recipe |
-| [BS Sequence IO](https://github.com/juangea/bs-comfyui-sequence-io) | The frame sequences of the output sets: PNG 16-bit and EXR, any folder, numbered from 1001 |
+| [Bone-Studio Sequence IO](https://github.com/juangea/bs-comfyui-sequence-io) | The frame sequences of the output sets: PNG 16-bit and EXR, any folder, numbered from 1001 |
 
 Only the first one is needed to load the nodes. The others are what the recipes below wire them to.
 
@@ -46,7 +46,7 @@ git clone https://github.com/juangea/bs-comfyui-minimax-tools
 
 There is nothing to `pip install`: the pack uses only what ComfyUI already ships. The nodes appear under
 **Bone-Studio / MiniMax H3** and **Bone-Studio / MiniMax H3 Image**, with names like `BS H3 Plan`.
-The output sets are under *Subgraph Blueprints > BS Minimax Tools > Output*.
+The output sets are under *Subgraph Blueprints > Bone-Studio Minimax Tools > Output*.
 
 Every node writes its result on itself after it runs (the plan, the label map, the lint report), so you can
 read a graph without opening a preview node.
@@ -458,19 +458,19 @@ ones write:
 | **BS Output - Frames (EXR 32-bit)** | A float EXR sequence, converted to linear, numbered from 1001. With it, the sound as FLAC and an H.264 preview | Compositing in linear light |
 
 Each set is one node with `images`, `audio`, `fps` and a name. They are **subgraph blueprints**, in the node library of
-any workflow: search `BS Output`, or open *Subgraph Blueprints > BS Minimax Tools > Output*, and wire `images` and
+any workflow: search `BS Output`, or open *Subgraph Blueprints > Bone-Studio Minimax Tools > Output*, and wire `images` and
 `audio`. ComfyUI reads them from this pack's `subgraphs/` folder. Double-click a set to see or change what is inside.
 Several can run in the same queue.
 
 - **Light video**: the quality is the `crf` of the *Save Video* node inside the set; lower is better and larger.
 - **Master video**: `chroma` 422 writes ProRes 422 HQ (about 100 Mbps at 1344x768); 444 writes ProRes 4444 (about 150 Mbps).
   The mov carries the sound as AAC, which is why the lossless FLAC comes with it.
-- **Frames**: `folder` is a subfolder of ComfyUI's output, or a full path BS Sequence IO is allowed to write to;
+- **Frames**: `folder` is a subfolder of ComfyUI's output, or a full path Bone-Studio Sequence IO is allowed to write to;
   `filename` is the name with `####` for the number. `video_prefix` names the preview and the sound. A 16-bit PNG at 1344x768 is about 3.7 MB a frame and a float
   EXR about 9.5 MB; set `pixel_type` to `half` for 16-bit float at about half the size.
 - **Reading them back** without loss: *Load Video* opens the ProRes master; the *Load PNG Sequence* and *Load EXR Sequence*
-  nodes of BS Sequence IO open a folder of frames as images, with their frame rate.
-- The frame sets use BS Sequence IO, and its EXR writer needs the `OpenEXR` Python module in ComfyUI's environment.
+  nodes of Bone-Studio Sequence IO open a folder of frames as images, with their frame rate.
+- The frame sets use Bone-Studio Sequence IO, and its EXR writer needs the `OpenEXR` Python module in ComfyUI's environment.
   Without that pack, ComfyUI's own *Save Image (Advanced)* also writes 16-bit PNG and 32-bit float EXR, with ComfyUI's
   numbering.
 - `audio` is required by the master and frame sets, because they save it. For silent pictures use the light video, or

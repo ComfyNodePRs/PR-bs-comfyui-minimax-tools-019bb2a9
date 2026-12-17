@@ -38,8 +38,8 @@ def _zone_of(wf):
     return out
 
 
-def test_there_are_forty_two_examples():
-    assert len(H3_FILES) == 42
+def test_there_are_forty_three_examples():
+    assert len(H3_FILES) == 43
 
 
 def test_there_are_fourteen_ltx_examples():
@@ -231,7 +231,12 @@ def test_set_and_get_nodes_pair_up_by_name_and_type(path):
 
 @pytest.mark.parametrize("path", FILES, ids=os.path.basename)
 def test_nodes_do_not_overlap(path):
+    """No node sits on top of another. NKD Sigmas Curve is counted with its curve editor: a frontend without its pack
+    measures it 146 high, while the editor takes about 390, and the nodes under it end up hidden."""
     wf = _load(path)
+    for n in wf["nodes"]:
+        if n["type"] == "NKDSigmasCurve":
+            assert n["size"][1] >= 420, ("NKD Sigmas Curve needs room for its curve editor", n.get("title"), n["size"])
     boxes = [(n["pos"][0], n["pos"][1] - HEAD, n["size"][0], n["size"][1] + HEAD, n.get("title") or n["type"]) for n in wf["nodes"]]
     for i, a in enumerate(boxes):
         for b in boxes[i + 1:]:
@@ -400,3 +405,4 @@ def test_long_take_example_wires_the_windows_from_its_encode_node():
     told = [p.split("detailed_description:")[1].split("overall_soundscape:")[0] for p in prompts]      # the sound line is the same in every window
     assert "Inside the cockpit" in told[0] and "Inside the cockpit" not in told[3] and "engine nozzles" in told[3] and "engine nozzles" not in told[0]
     assert all(len(p) < G.MAX_PROMPT_CHARS for p in prompts)
+

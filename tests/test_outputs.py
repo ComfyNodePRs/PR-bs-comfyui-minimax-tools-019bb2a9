@@ -38,7 +38,7 @@ def test_a_set_is_one_node_with_its_definition(name):
     assert len(wf["nodes"]) == 1 and len(subs) == 1 and wf["links"] == []
     sg, node = subs[0], wf["nodes"][0]
     assert node["type"] == sg["id"] and node["title"] == name and sg["name"] == name
-    assert sg["category"] == "BS Minimax Tools/Output" and len(sg["description"]) > 40
+    assert sg["category"] == "Bone-Studio Minimax Tools/Output" and len(sg["description"]) > 40
     counts = {}
     for n in sg["nodes"]:
         counts[n["type"]] = counts.get(n["type"], 0) + 1

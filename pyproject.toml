@@ -1,6 +1,6 @@
 [project]
 name = "bs-comfyui-minimax-tools"
-version = "0.2.0"
+version = "0.2.1"
 description = "Comfort tools for MiniMax H3 and H3-Image in ComfyUI: legal sizes and lengths, prompts in the official grammar (base, six-section Ref2VA, H3-Image captions and edit briefs), reference labels that always match the wiring, task presets for video and stills, prompt linters, and quality helpers (conform video and audio, draft keyframes, fast-motion spans, crop and paste back, a finishing grade with LUT support). Designed to be combined with ComfyUI's own MiniMax H3 nodes and NKD. A Bone-Studio tool."
 authors = [
     { name = "Enob-Studio S.L." },
@@ -24,7 +24,7 @@ Issues = "https://github.com/juangea/bs-comfyui-minimax-tools/issues"
 # Metadata for the ComfyUI Registry (comfy-cli). Does not affect runtime.
 [tool.comfy]
 PublisherId = "bonestudio"
-DisplayName = "BS Minimax Tools"
+DisplayName = "Bone-Studio Minimax Tools"
 Icon = "https://raw.githubusercontent.com/juangea/bs-comfyui-minimax-tools/main/docs/icon.png"
 # MiniMax H3 and H3-Image core support (comfy_extras/nodes_minimax_h3.py), as the README asks.
 requires-comfyui = ">=0.48.0"

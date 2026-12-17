@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-only
 # Copyright (C) 2026 Enob-Studio S.L. and Juan Gea
-"""BS Minimax Tools: custom nodes that make MiniMax H3 comfortable in ComfyUI.
+"""Bone-Studio Minimax Tools: custom nodes that make MiniMax H3 comfortable in ComfyUI.
 
 They plan legal sizes and lengths, write prompts in the official grammar, keep reference labels and
 wiring in step, and add quality helpers, for H3 video and for H3-Image. They are meant to be combined with

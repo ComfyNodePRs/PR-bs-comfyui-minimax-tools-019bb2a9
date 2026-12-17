@@ -1061,8 +1061,8 @@
      }
     ],
     "extra": {},
-    "category": "BS Minimax Tools/Output",
-    "description": "The frames as a 32-bit float EXR sequence, converted to linear, in their own folder, numbered from 1001. Set pixel_type to half for 16-bit float at half the size. With it, the sound as a lossless FLAC and a light H.264 preview of the same frames. Needs BS Sequence IO."
+    "category": "Bone-Studio Minimax Tools/Output",
+    "description": "The frames as a 32-bit float EXR sequence, converted to linear, in their own folder, numbered from 1001. Set pixel_type to half for 16-bit float at half the size. With it, the sound as a lossless FLAC and a light H.264 preview of the same frames. Needs Bone-Studio Sequence IO."
    }
   ]
  },

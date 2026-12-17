@@ -944,7 +944,7 @@
      }
     ],
     "extra": {},
-    "category": "BS Minimax Tools/Output",
+    "category": "Bone-Studio Minimax Tools/Output",
     "description": "A master video with the least compression: ProRes 422 HQ, 10-bit, in a mov. Set chroma to 444 for ProRes 4444. With it, the sound as a lossless FLAC and a light H.264 preview of the same frames."
    }
   ]

@@ -447,7 +447,7 @@
      }
     ],
     "extra": {},
-    "category": "BS Minimax Tools/Output",
+    "category": "Bone-Studio Minimax Tools/Output",
     "description": "One light H.264 video (mp4) with the sound inside: fast to write, small, plays everywhere. The quality is the crf of the Save Video node inside the set: lower is better and larger (18 by default)."
    }
   ]
