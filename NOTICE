@@ -1,0 +1,42 @@
+BS Minimax Tools
+Copyright (C) 2026 Enob-Studio S.L. and Juan Gea
+
+This program is free software: it is licensed under the GNU General Public License,
+version 3.0 (GPL-3.0-only). See the LICENSE file for the full text.
+
+------------------------------------------------------------------------------
+Relicensing
+------------------------------------------------------------------------------
+As the sole copyright holders, Enob-Studio S.L. and Juan Gea reserve the right to
+release this code under different terms (for example Apache-2.0 or MIT) in the future.
+The GPL applies to recipients, not to the copyright holders.
+
+------------------------------------------------------------------------------
+Trademarks / brand (NOT covered by the GPL)
+------------------------------------------------------------------------------
+"Bone-Studio" (the public brand) is a trademark of Enob-Studio S.L., all rights reserved.
+It is NOT licensed under the GPL and may not be used to represent, brand or endorse derived
+or third-party works without written permission from Enob-Studio S.L.
+
+------------------------------------------------------------------------------
+Third-party references
+------------------------------------------------------------------------------
+The frame-grid and canvas arithmetic (17k+5 frames, 768 short edge, 768x1344 area cap,
+multiples of 32) mirrors the equivalent functions of ComfyUI (comfy_extras/nodes_minimax_h3.py,
+GPL-3.0). BS H3 Reference Encode calls ComfyUI's own MiniMaxH3ReferenceToVideo node at run time.
+The prompt structure (field names, labels, task types, retention markers, fixed instruction
+lines) follows MiniMax's public H3 prompt-writing guide. The tone-curve interpolation is the
+Fritsch-Carlson monotone cubic scheme. No third-party code is redistributed.
+
+"MiniMax" and "MiniMax H3" belong to their owner. NKD nodes are by Nekodificador and WAS H3
+nodes by WASasquatch; this pack is independent of both and only designed to work next to them.
+MiniMax H3 has its own model licence, which this pack does not change.
+
+------------------------------------------------------------------------------
+DISCLAIMER OF WARRANTY AND LIABILITY
+------------------------------------------------------------------------------
+This software is provided "AS IS", WITHOUT WARRANTY OF ANY KIND. It runs generative video
+models on the user's hardware at the user's request. To the maximum extent permitted by
+applicable law, Enob-Studio S.L. and Juan Gea shall NOT be liable for any damage, data loss,
+or for the content the user generates or how it is used. You use this software entirely at
+your own risk. See also sections 15 and 16 of the GPLv3 (LICENSE).

@@ -1,0 +1,1072 @@
+{
+ "id": "0f31a5a9-d055-490e-b05e-c7660e385b86",
+ "revision": 0,
+ "last_node_id": 16,
+ "last_link_id": 26,
+ "nodes": [
+  {
+   "id": 16,
+   "type": "a4456a9f-075e-4e49-b1a8-0f53fcd492d3",
+   "pos": [
+    0,
+    0
+   ],
+   "size": [
+    380,
+    228
+   ],
+   "flags": {},
+   "order": 0,
+   "mode": 0,
+   "properties": {
+    "previewExposures": [
+     {
+      "name": "audioUI",
+      "sourceNodeId": "15",
+      "sourcePreviewName": "audioUI"
+     }
+    ]
+   },
+   "inputs": [
+    {
+     "localized_name": "images",
+     "name": "images",
+     "type": "IMAGE",
+     "link": null
+    },
+    {
+     "localized_name": "audio",
+     "name": "audio",
+     "type": "AUDIO",
+     "link": null
+    },
+    {
+     "localized_name": "folder",
+     "name": "folder",
+     "type": "STRING",
+     "widget": {
+      "name": "folder"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "filename",
+     "name": "filename",
+     "type": "STRING",
+     "widget": {
+      "name": "filename"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "start_number",
+     "name": "start_number",
+     "type": "INT",
+     "widget": {
+      "name": "start_number"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "fps",
+     "name": "fps",
+     "type": "FLOAT",
+     "widget": {
+      "name": "fps"
+     },
+     "link": null
+    },
+    {
+     "label": "video_prefix",
+     "localized_name": "string_a",
+     "name": "string_a",
+     "type": "STRING",
+     "widget": {
+      "name": "string_a"
+     },
+     "link": null
+    },
+    {
+     "label": "pixel_type (float = 32-bit)",
+     "name": "pixel_type",
+     "type": "COMBO",
+     "widget": {
+      "name": "pixel_type"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "folder",
+     "name": "folder",
+     "type": "STRING",
+     "links": []
+    },
+    {
+     "localized_name": "video",
+     "name": "video",
+     "type": "VIDEO",
+     "links": []
+    }
+   ],
+   "widgets_values": [
+    "frames/BS_output",
+    "frame.####",
+    1001,
+    24,
+    "frames/BS_output",
+    "float"
+   ],
+   "widgets_values_named": {
+    "folder": "frames/BS_output",
+    "filename": "frame.####",
+    "start_number": 1001,
+    "fps": 24,
+    "string_a": "frames/BS_output",
+    "pixel_type": "float"
+   },
+   "title": "BS Output - Frames (EXR 32-bit)"
+  }
+ ],
+ "links": [],
+ "groups": [],
+ "definitions": {
+  "subgraphs": [
+   {
+    "id": "a4456a9f-075e-4e49-b1a8-0f53fcd492d3",
+    "version": 1,
+    "state": {
+     "lastGroupId": 0,
+     "lastNodeId": 16,
+     "lastLinkId": 26,
+     "lastRerouteId": 0
+    },
+    "revision": 0,
+    "config": {},
+    "name": "BS Output - Frames (EXR 32-bit)",
+    "inputNode": {
+     "id": -10,
+     "bounding": [
+      -188,
+      -94,
+      128,
+      188
+     ]
+    },
+    "outputNode": {
+     "id": -20,
+     "bounding": [
+      60,
+      -44,
+      128,
+      88
+     ]
+    },
+    "inputs": [
+     {
+      "id": "58656e58-b067-42cc-ad04-f7819d592fa8",
+      "name": "images",
+      "type": "IMAGE",
+      "linkIds": [
+       1,
+       10
+      ],
+      "localized_name": "images",
+      "pos": [
+       51,
+       24
+      ]
+     },
+     {
+      "id": "f1900c82-0898-4599-9714-19f2bd0bf105",
+      "name": "audio",
+      "type": "AUDIO",
+      "linkIds": [
+       11,
+       12
+      ],
+      "localized_name": "audio",
+      "shape": 7,
+      "pos": [
+       51,
+       124
+      ]
+     },
+     {
+      "id": "a1768ac2-9efa-4b78-bca5-c3fb5e3365af",
+      "name": "folder",
+      "type": "STRING",
+      "linkIds": [
+       3
+      ],
+      "localized_name": "folder",
+      "pos": [
+       51,
+       44
+      ]
+     },
+     {
+      "id": "4ab23856-974b-4a0b-b7d1-b8a1416ea8ba",
+      "name": "filename",
+      "type": "STRING",
+      "linkIds": [
+       4
+      ],
+      "localized_name": "filename",
+      "pos": [
+       51,
+       64
+      ]
+     },
+     {
+      "id": "9364485b-329f-4685-aab9-2eb8bca3374d",
+      "name": "start_number",
+      "type": "INT",
+      "linkIds": [
+       5
+      ],
+      "localized_name": "start_number",
+      "pos": [
+       51,
+       84
+      ]
+     },
+     {
+      "id": "f0e3732e-a503-48f2-872b-5c5009914e27",
+      "name": "fps",
+      "type": "FLOAT",
+      "linkIds": [
+       2,
+       13
+      ],
+      "localized_name": "fps",
+      "pos": [
+       51,
+       104
+      ]
+     },
+     {
+      "id": "0628f942-2deb-42e9-b257-2e0a6a8b8673",
+      "name": "string_a",
+      "type": "STRING",
+      "linkIds": [
+       6,
+       7
+      ],
+      "localized_name": "string_a",
+      "label": "video_prefix",
+      "pos": [
+       51,
+       144
+      ]
+     },
+     {
+      "id": "a0734a52-1d0e-4a31-a1d6-0673fb46823a",
+      "name": "pixel_type",
+      "type": "COMBO",
+      "linkIds": [
+       26
+      ],
+      "label": "pixel_type (float = 32-bit)",
+      "pos": [
+       0,
+       0
+      ]
+     }
+    ],
+    "outputs": [
+     {
+      "id": "c38cc3f8-420c-448d-807c-76aaa30f421c",
+      "name": "folder",
+      "type": "STRING",
+      "linkIds": [
+       8
+      ],
+      "localized_name": "folder",
+      "pos": [
+       24,
+       24
+      ]
+     },
+     {
+      "id": "7f10486b-e656-4530-a88a-ce7a9f825847",
+      "name": "video",
+      "type": "VIDEO",
+      "linkIds": [
+       9
+      ],
+      "localized_name": "video",
+      "pos": [
+       24,
+       44
+      ]
+     }
+    ],
+    "widgets": [],
+    "nodes": [
+     {
+      "id": 10,
+      "type": "SequenceIO_SaveEXR",
+      "pos": [
+       500,
+       -420
+      ],
+      "size": [
+       339.3072265625,
+       390
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+       "Node name for S&R": "SequenceIO_SaveEXR"
+      },
+      "inputs": [
+       {
+        "localized_name": "images",
+        "name": "images",
+        "type": "IMAGE",
+        "link": 1
+       },
+       {
+        "localized_name": "folder",
+        "name": "folder",
+        "type": "STRING",
+        "widget": {
+         "name": "folder"
+        },
+        "link": 3
+       },
+       {
+        "localized_name": "filename",
+        "name": "filename",
+        "type": "STRING",
+        "widget": {
+         "name": "filename"
+        },
+        "link": 4
+       },
+       {
+        "localized_name": "start_number",
+        "name": "start_number",
+        "type": "INT",
+        "widget": {
+         "name": "start_number"
+        },
+        "link": 5
+       },
+       {
+        "localized_name": "fps",
+        "name": "fps",
+        "type": "FLOAT",
+        "widget": {
+         "name": "fps"
+        },
+        "link": 2
+       },
+       {
+        "localized_name": "existing_files",
+        "name": "existing_files",
+        "type": "COMBO",
+        "widget": {
+         "name": "existing_files"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "write_mode",
+        "name": "write_mode",
+        "type": "COMBO",
+        "widget": {
+         "name": "write_mode"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "preview",
+        "name": "preview",
+        "type": "COMBO",
+        "widget": {
+         "name": "preview"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "write_sidecar",
+        "name": "write_sidecar",
+        "type": "BOOLEAN",
+        "widget": {
+         "name": "write_sidecar"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "pixel_type",
+        "name": "pixel_type",
+        "type": "COMBO",
+        "widget": {
+         "name": "pixel_type"
+        },
+        "link": 26
+       },
+       {
+        "localized_name": "compression",
+        "name": "compression",
+        "type": "COMBO",
+        "widget": {
+         "name": "compression"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "dwa_compression_level",
+        "name": "dwa_compression_level",
+        "type": "FLOAT",
+        "widget": {
+         "name": "dwa_compression_level"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "colorspace",
+        "name": "colorspace",
+        "type": "COMBO",
+        "widget": {
+         "name": "colorspace"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "alpha",
+        "name": "alpha",
+        "type": "COMBO",
+        "widget": {
+         "name": "alpha"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "alpha_mode",
+        "name": "alpha_mode",
+        "type": "COMBO",
+        "widget": {
+         "name": "alpha_mode"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "mask",
+        "name": "mask",
+        "shape": 7,
+        "type": "MASK",
+        "link": null
+       }
+      ],
+      "outputs": [
+       {
+        "localized_name": "folder",
+        "name": "folder",
+        "type": "STRING",
+        "links": [
+         8
+        ]
+       },
+       {
+        "localized_name": "frame_count",
+        "name": "frame_count",
+        "type": "INT",
+        "links": null
+       }
+      ],
+      "title": "Save frames, EXR: float = 32-bit, half = 16-bit",
+      "widgets_values": [
+       "frames/BS_output",
+       "frame.####",
+       1001,
+       24,
+       "overwrite",
+       "blocking",
+       "first_frame",
+       true,
+       "float",
+       "zip",
+       45,
+       "srgb_to_linear",
+       "auto",
+       "straight"
+      ],
+      "widgets_values_named": {
+       "folder": "frames/BS_output",
+       "filename": "frame.####",
+       "start_number": 1001,
+       "fps": 24,
+       "existing_files": "overwrite",
+       "write_mode": "blocking",
+       "preview": "first_frame",
+       "write_sidecar": true,
+       "pixel_type": "float",
+       "compression": "zip",
+       "dwa_compression_level": 45,
+       "colorspace": "srgb_to_linear",
+       "alpha": "auto",
+       "alpha_mode": "straight"
+      }
+     },
+     {
+      "id": 11,
+      "type": "CreateVideo",
+      "pos": [
+       500,
+       520
+      ],
+      "size": [
+       284.158203125,
+       174
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "properties": {
+       "Node name for S&R": "CreateVideo"
+      },
+      "inputs": [
+       {
+        "localized_name": "images",
+        "name": "images",
+        "type": "IMAGE",
+        "link": 10
+       },
+       {
+        "localized_name": "fps",
+        "name": "fps",
+        "type": "FLOAT",
+        "widget": {
+         "name": "fps"
+        },
+        "link": 13
+       },
+       {
+        "localized_name": "audio",
+        "name": "audio",
+        "shape": 7,
+        "type": "AUDIO",
+        "link": 11
+       },
+       {
+        "localized_name": "bit_depth",
+        "name": "bit_depth",
+        "shape": 7,
+        "type": "COMBO",
+        "widget": {
+         "name": "bit_depth"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "color_space",
+        "name": "color_space",
+        "shape": 7,
+        "type": "COMBO",
+        "widget": {
+         "name": "color_space"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "chroma_subsampling",
+        "name": "chroma_subsampling",
+        "shape": 7,
+        "type": "COMBO",
+        "widget": {
+         "name": "chroma_subsampling"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "codec",
+        "name": "codec",
+        "shape": 7,
+        "type": "COMBO",
+        "widget": {
+         "name": "codec"
+        },
+        "link": null
+       }
+      ],
+      "outputs": [
+       {
+        "localized_name": "VIDEO",
+        "name": "VIDEO",
+        "type": "VIDEO",
+        "links": [
+         16
+        ]
+       }
+      ],
+      "title": "Preview: frames and sound",
+      "widgets_values": [
+       24,
+       "auto",
+       "sRGB",
+       "auto",
+       "none"
+      ],
+      "widgets_values_named": {
+       "fps": 24,
+       "bit_depth": "auto",
+       "color_space": "sRGB",
+       "chroma_subsampling": "auto",
+       "codec": "none"
+      }
+     },
+     {
+      "id": 12,
+      "type": "StringConcatenate",
+      "pos": [
+       500,
+       780
+      ],
+      "size": [
+       400,
+       200
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "properties": {
+       "Node name for S&R": "StringConcatenate"
+      },
+      "inputs": [
+       {
+        "localized_name": "string_a",
+        "name": "string_a",
+        "type": "STRING",
+        "widget": {
+         "name": "string_a"
+        },
+        "link": 6
+       },
+       {
+        "localized_name": "string_b",
+        "name": "string_b",
+        "type": "STRING",
+        "widget": {
+         "name": "string_b"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "delimiter",
+        "name": "delimiter",
+        "type": "STRING",
+        "widget": {
+         "name": "delimiter"
+        },
+        "link": null
+       }
+      ],
+      "outputs": [
+       {
+        "localized_name": "STRING",
+        "name": "STRING",
+        "type": "STRING",
+        "links": [
+         14
+        ]
+       }
+      ],
+      "title": "Name of the preview",
+      "widgets_values": [
+       "",
+       "_preview",
+       ""
+      ],
+      "widgets_values_named": {
+       "string_a": "",
+       "string_b": "_preview",
+       "delimiter": ""
+      }
+     },
+     {
+      "id": 13,
+      "type": "SaveVideo",
+      "pos": [
+       900,
+       520
+      ],
+      "size": [
+       270,
+       154
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "properties": {},
+      "inputs": [
+       {
+        "localized_name": "video",
+        "name": "video",
+        "type": "VIDEO",
+        "link": 16
+       },
+       {
+        "localized_name": "filename_prefix",
+        "name": "filename_prefix",
+        "type": "STRING",
+        "widget": {
+         "name": "filename_prefix"
+        },
+        "link": 14
+       },
+       {
+        "localized_name": "format",
+        "name": "format",
+        "type": "COMFY_DYNAMICCOMBO_V3",
+        "widget": {
+         "name": "format"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "codec",
+        "name": "format.codec",
+        "type": "COMFY_DYNAMICCOMBO_V3",
+        "widget": {
+         "name": "format.codec"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "encoding",
+        "name": "format.codec.encoding",
+        "shape": 7,
+        "type": "COMFY_DYNAMICCOMBO_V3",
+        "widget": {
+         "name": "format.codec.encoding"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "crf",
+        "name": "format.codec.encoding.crf",
+        "type": "FLOAT",
+        "widget": {
+         "name": "format.codec.encoding.crf"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "codec",
+        "name": "codec",
+        "shape": 7,
+        "type": "COMFY_DYNAMICCOMBO_V3",
+        "widget": {
+         "name": "codec"
+        },
+        "link": null
+       }
+      ],
+      "outputs": [
+       {
+        "localized_name": "video",
+        "name": "video",
+        "type": "VIDEO",
+        "links": [
+         9
+        ]
+       }
+      ],
+      "title": "Save preview, H.264 (mp4)",
+      "widgets_values": [
+       "video/ComfyUI",
+       "mp4",
+       "h264",
+       "re-encode",
+       18,
+       "auto"
+      ],
+      "widgets_values_named": {
+       "filename_prefix": "video/ComfyUI",
+       "format": "mp4",
+       "format.codec": "h264",
+       "format.codec.encoding": "re-encode",
+       "format.codec.encoding.crf": 18,
+       "codec": "auto"
+      }
+     },
+     {
+      "id": 14,
+      "type": "StringConcatenate",
+      "pos": [
+       500,
+       1000
+      ],
+      "size": [
+       400,
+       200
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "properties": {
+       "Node name for S&R": "StringConcatenate"
+      },
+      "inputs": [
+       {
+        "localized_name": "string_a",
+        "name": "string_a",
+        "type": "STRING",
+        "widget": {
+         "name": "string_a"
+        },
+        "link": 7
+       },
+       {
+        "localized_name": "string_b",
+        "name": "string_b",
+        "type": "STRING",
+        "widget": {
+         "name": "string_b"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "delimiter",
+        "name": "delimiter",
+        "type": "STRING",
+        "widget": {
+         "name": "delimiter"
+        },
+        "link": null
+       }
+      ],
+      "outputs": [
+       {
+        "localized_name": "STRING",
+        "name": "STRING",
+        "type": "STRING",
+        "links": [
+         15
+        ]
+       }
+      ],
+      "title": "Name of the sound file",
+      "widgets_values": [
+       "",
+       "_audio",
+       ""
+      ],
+      "widgets_values_named": {
+       "string_a": "",
+       "string_b": "_audio",
+       "delimiter": ""
+      }
+     },
+     {
+      "id": 15,
+      "type": "SaveAudio",
+      "pos": [
+       900,
+       1000
+      ],
+      "size": [
+       329.2798828125,
+       112
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "properties": {},
+      "inputs": [
+       {
+        "localized_name": "audio",
+        "name": "audio",
+        "type": "AUDIO",
+        "link": 12
+       },
+       {
+        "localized_name": "filename_prefix",
+        "name": "filename_prefix",
+        "type": "STRING",
+        "widget": {
+         "name": "filename_prefix"
+        },
+        "link": 15
+       },
+       {
+        "localized_name": "audioUI",
+        "name": "audioUI",
+        "type": "AUDIO_UI",
+        "widget": {
+         "name": "audioUI"
+        },
+        "link": null
+       }
+      ],
+      "outputs": [
+       {
+        "localized_name": "audio",
+        "name": "audio",
+        "type": "AUDIO",
+        "links": null
+       }
+      ],
+      "title": "Save sound, lossless (FLAC)",
+      "widgets_values": [
+       "audio/ComfyUI"
+      ],
+      "widgets_values_named": {
+       "filename_prefix": "audio/ComfyUI"
+      }
+     }
+    ],
+    "groups": [],
+    "links": [
+     {
+      "id": 15,
+      "origin_id": 14,
+      "origin_slot": 0,
+      "target_id": 15,
+      "target_slot": 1,
+      "type": "STRING"
+     },
+     {
+      "id": 8,
+      "origin_id": 10,
+      "origin_slot": 0,
+      "target_id": -20,
+      "target_slot": 0,
+      "type": "STRING"
+     },
+     {
+      "id": 9,
+      "origin_id": 13,
+      "origin_slot": 0,
+      "target_id": -20,
+      "target_slot": 1,
+      "type": "VIDEO"
+     },
+     {
+      "id": 1,
+      "origin_id": -10,
+      "origin_slot": 0,
+      "target_id": 10,
+      "target_slot": 0,
+      "type": "IMAGE"
+     },
+     {
+      "id": 10,
+      "origin_id": -10,
+      "origin_slot": 0,
+      "target_id": 11,
+      "target_slot": 0,
+      "type": "IMAGE"
+     },
+     {
+      "id": 11,
+      "origin_id": -10,
+      "origin_slot": 1,
+      "target_id": 11,
+      "target_slot": 2,
+      "type": "AUDIO"
+     },
+     {
+      "id": 12,
+      "origin_id": -10,
+      "origin_slot": 1,
+      "target_id": 15,
+      "target_slot": 0,
+      "type": "AUDIO"
+     },
+     {
+      "id": 3,
+      "origin_id": -10,
+      "origin_slot": 2,
+      "target_id": 10,
+      "target_slot": 1,
+      "type": "STRING"
+     },
+     {
+      "id": 4,
+      "origin_id": -10,
+      "origin_slot": 3,
+      "target_id": 10,
+      "target_slot": 2,
+      "type": "STRING"
+     },
+     {
+      "id": 5,
+      "origin_id": -10,
+      "origin_slot": 4,
+      "target_id": 10,
+      "target_slot": 3,
+      "type": "INT"
+     },
+     {
+      "id": 2,
+      "origin_id": -10,
+      "origin_slot": 5,
+      "target_id": 10,
+      "target_slot": 4,
+      "type": "FLOAT"
+     },
+     {
+      "id": 13,
+      "origin_id": -10,
+      "origin_slot": 5,
+      "target_id": 11,
+      "target_slot": 1,
+      "type": "FLOAT"
+     },
+     {
+      "id": 6,
+      "origin_id": -10,
+      "origin_slot": 6,
+      "target_id": 12,
+      "target_slot": 0,
+      "type": "STRING"
+     },
+     {
+      "id": 7,
+      "origin_id": -10,
+      "origin_slot": 6,
+      "target_id": 14,
+      "target_slot": 0,
+      "type": "STRING"
+     },
+     {
+      "id": 26,
+      "origin_id": -10,
+      "origin_slot": 7,
+      "target_id": 10,
+      "target_slot": 9,
+      "type": "COMBO"
+     },
+     {
+      "id": 16,
+      "origin_id": 11,
+      "origin_slot": 0,
+      "target_id": 13,
+      "target_slot": 0,
+      "type": "VIDEO"
+     },
+     {
+      "id": 14,
+      "origin_id": 12,
+      "origin_slot": 0,
+      "target_id": 13,
+      "target_slot": 1,
+      "type": "STRING"
+     }
+    ],
+    "extra": {},
+    "category": "BS Minimax Tools/Output",
+    "description": "The frames as a 32-bit float EXR sequence, converted to linear, in their own folder, numbered from 1001. Set pixel_type to half for 16-bit float at half the size. With it, the sound as a lossless FLAC and a light H.264 preview of the same frames. Needs BS Sequence IO."
+   }
+  ]
+ },
+ "config": {},
+ "extra": {},
+ "version": 0.4
+}

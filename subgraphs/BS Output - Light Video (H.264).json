@@ -1,0 +1,458 @@
+{
+ "id": "f0721f26-8536-493d-95a5-81be7276ab27",
+ "revision": 0,
+ "last_node_id": 8,
+ "last_link_id": 11,
+ "nodes": [
+  {
+   "id": 8,
+   "type": "80013669-78da-42dc-8df8-6a2a50e37cca",
+   "pos": [
+    0,
+    0
+   ],
+   "size": [
+    380,
+    102
+   ],
+   "flags": {},
+   "order": 0,
+   "mode": 0,
+   "properties": {
+    "proxyWidgets": [],
+    "previewExposures": []
+   },
+   "inputs": [
+    {
+     "localized_name": "images",
+     "name": "images",
+     "type": "IMAGE",
+     "link": null
+    },
+    {
+     "localized_name": "audio",
+     "name": "audio",
+     "shape": 7,
+     "type": "AUDIO",
+     "link": null
+    },
+    {
+     "localized_name": "fps",
+     "name": "fps",
+     "type": "FLOAT",
+     "widget": {
+      "name": "fps"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "filename_prefix",
+     "name": "filename_prefix",
+     "type": "STRING",
+     "widget": {
+      "name": "filename_prefix"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "video",
+     "name": "video",
+     "type": "VIDEO",
+     "links": []
+    }
+   ],
+   "widgets_values": [
+    24,
+    "video/BS_output"
+   ],
+   "widgets_values_named": {
+    "fps": 24,
+    "filename_prefix": "video/BS_output"
+   },
+   "title": "BS Output - Light Video (H.264)"
+  }
+ ],
+ "links": [],
+ "groups": [],
+ "definitions": {
+  "subgraphs": [
+   {
+    "id": "80013669-78da-42dc-8df8-6a2a50e37cca",
+    "version": 1,
+    "state": {
+     "lastGroupId": 0,
+     "lastNodeId": 8,
+     "lastLinkId": 11,
+     "lastRerouteId": 0
+    },
+    "revision": 0,
+    "config": {},
+    "name": "BS Output - Light Video (H.264)",
+    "inputNode": {
+     "id": -10,
+     "bounding": [
+      -195.0234375,
+      -64,
+      135.0234375,
+      128
+     ]
+    },
+    "outputNode": {
+     "id": -20,
+     "bounding": [
+      60,
+      -34,
+      128,
+      68
+     ]
+    },
+    "inputs": [
+     {
+      "id": "f3e1f6f6-f4ca-40b6-88b3-a40603d23293",
+      "name": "images",
+      "type": "IMAGE",
+      "linkIds": [
+       1
+      ],
+      "localized_name": "images",
+      "pos": [
+       51,
+       24
+      ]
+     },
+     {
+      "id": "92de1e17-2d16-4164-9ca4-f2a0e0426b21",
+      "name": "audio",
+      "type": "AUDIO",
+      "linkIds": [
+       2
+      ],
+      "localized_name": "audio",
+      "shape": 7,
+      "pos": [
+       51,
+       64
+      ]
+     },
+     {
+      "id": "ad1f3194-aca8-4c41-9917-69a6b064ce38",
+      "name": "fps",
+      "type": "FLOAT",
+      "linkIds": [
+       3
+      ],
+      "localized_name": "fps",
+      "pos": [
+       51,
+       44
+      ]
+     },
+     {
+      "id": "c5f141b3-1bae-4058-a58d-a884316ee061",
+      "name": "filename_prefix",
+      "type": "STRING",
+      "linkIds": [
+       4
+      ],
+      "localized_name": "filename_prefix",
+      "pos": [
+       51,
+       84
+      ]
+     }
+    ],
+    "outputs": [
+     {
+      "id": "37575709-802d-4328-9b68-f030a8fb894d",
+      "name": "video",
+      "type": "VIDEO",
+      "linkIds": [
+       6
+      ],
+      "localized_name": "video",
+      "pos": [
+       24,
+       24
+      ]
+     }
+    ],
+    "widgets": [],
+    "nodes": [
+     {
+      "id": 6,
+      "type": "CreateVideo",
+      "pos": [
+       500,
+       100
+      ],
+      "size": [
+       284.158203125,
+       174
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+       "Node name for S&R": "CreateVideo"
+      },
+      "inputs": [
+       {
+        "localized_name": "images",
+        "name": "images",
+        "type": "IMAGE",
+        "link": 1
+       },
+       {
+        "localized_name": "fps",
+        "name": "fps",
+        "type": "FLOAT",
+        "widget": {
+         "name": "fps"
+        },
+        "link": 3
+       },
+       {
+        "localized_name": "audio",
+        "name": "audio",
+        "shape": 7,
+        "type": "AUDIO",
+        "link": 2
+       },
+       {
+        "localized_name": "bit_depth",
+        "name": "bit_depth",
+        "shape": 7,
+        "type": "COMBO",
+        "widget": {
+         "name": "bit_depth"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "color_space",
+        "name": "color_space",
+        "shape": 7,
+        "type": "COMBO",
+        "widget": {
+         "name": "color_space"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "chroma_subsampling",
+        "name": "chroma_subsampling",
+        "shape": 7,
+        "type": "COMBO",
+        "widget": {
+         "name": "chroma_subsampling"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "codec",
+        "name": "codec",
+        "shape": 7,
+        "type": "COMBO",
+        "widget": {
+         "name": "codec"
+        },
+        "link": null
+       }
+      ],
+      "outputs": [
+       {
+        "localized_name": "VIDEO",
+        "name": "VIDEO",
+        "type": "VIDEO",
+        "links": [
+         5
+        ]
+       }
+      ],
+      "title": "Frames and sound into a video",
+      "widgets_values": [
+       24,
+       "auto",
+       "sRGB",
+       "auto",
+       "none"
+      ],
+      "widgets_values_named": {
+       "fps": 24,
+       "bit_depth": "auto",
+       "color_space": "sRGB",
+       "chroma_subsampling": "auto",
+       "codec": "none"
+      }
+     },
+     {
+      "id": 7,
+      "type": "SaveVideo",
+      "pos": [
+       900,
+       100
+      ],
+      "size": [
+       356.444921875,
+       154
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "properties": {},
+      "inputs": [
+       {
+        "localized_name": "video",
+        "name": "video",
+        "type": "VIDEO",
+        "link": 5
+       },
+       {
+        "localized_name": "filename_prefix",
+        "name": "filename_prefix",
+        "type": "STRING",
+        "widget": {
+         "name": "filename_prefix"
+        },
+        "link": 4
+       },
+       {
+        "localized_name": "format",
+        "name": "format",
+        "type": "COMFY_DYNAMICCOMBO_V3",
+        "widget": {
+         "name": "format"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "codec",
+        "name": "format.codec",
+        "type": "COMFY_DYNAMICCOMBO_V3",
+        "widget": {
+         "name": "format.codec"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "encoding",
+        "name": "format.codec.encoding",
+        "shape": 7,
+        "type": "COMFY_DYNAMICCOMBO_V3",
+        "widget": {
+         "name": "format.codec.encoding"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "crf",
+        "name": "format.codec.encoding.crf",
+        "type": "FLOAT",
+        "widget": {
+         "name": "format.codec.encoding.crf"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "codec",
+        "name": "codec",
+        "shape": 7,
+        "type": "COMFY_DYNAMICCOMBO_V3",
+        "widget": {
+         "name": "codec"
+        },
+        "link": null
+       }
+      ],
+      "outputs": [
+       {
+        "localized_name": "video",
+        "name": "video",
+        "type": "VIDEO",
+        "links": [
+         6
+        ]
+       }
+      ],
+      "title": "Save H.264 (mp4): crf lower is better and larger",
+      "widgets_values": [
+       "video/BS_output",
+       "mp4",
+       "h264",
+       "re-encode",
+       18,
+       "auto"
+      ],
+      "widgets_values_named": {
+       "filename_prefix": "video/BS_output",
+       "format": "mp4",
+       "format.codec": "h264",
+       "format.codec.encoding": "re-encode",
+       "format.codec.encoding.crf": 18,
+       "codec": "auto"
+      }
+     }
+    ],
+    "groups": [],
+    "links": [
+     {
+      "id": 6,
+      "origin_id": 7,
+      "origin_slot": 0,
+      "target_id": -20,
+      "target_slot": 0,
+      "type": "VIDEO"
+     },
+     {
+      "id": 1,
+      "origin_id": -10,
+      "origin_slot": 0,
+      "target_id": 6,
+      "target_slot": 0,
+      "type": "IMAGE"
+     },
+     {
+      "id": 2,
+      "origin_id": -10,
+      "origin_slot": 1,
+      "target_id": 6,
+      "target_slot": 2,
+      "type": "AUDIO"
+     },
+     {
+      "id": 3,
+      "origin_id": -10,
+      "origin_slot": 2,
+      "target_id": 6,
+      "target_slot": 1,
+      "type": "FLOAT"
+     },
+     {
+      "id": 5,
+      "origin_id": 6,
+      "origin_slot": 0,
+      "target_id": 7,
+      "target_slot": 0,
+      "type": "VIDEO"
+     },
+     {
+      "id": 4,
+      "origin_id": -10,
+      "origin_slot": 3,
+      "target_id": 7,
+      "target_slot": 1,
+      "type": "STRING"
+     }
+    ],
+    "extra": {},
+    "category": "BS Minimax Tools/Output",
+    "description": "One light H.264 video (mp4) with the sound inside: fast to write, small, plays everywhere. The quality is the crf of the Save Video node inside the set: lower is better and larger (18 by default)."
+   }
+  ]
+ },
+ "config": {},
+ "extra": {},
+ "version": 0.4
+}

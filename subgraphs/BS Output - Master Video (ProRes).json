@@ -1,0 +1,955 @@
+{
+ "id": "5a4cb235-e327-47a1-867d-40fc4460b79c",
+ "revision": 0,
+ "last_node_id": 13,
+ "last_link_id": 21,
+ "nodes": [
+  {
+   "id": 13,
+   "type": "daa0d3c4-bcb9-4ef9-88ef-bbdb9264ebe3",
+   "pos": [
+    0,
+    0
+   ],
+   "size": [
+    380,
+    126
+   ],
+   "flags": {},
+   "order": 0,
+   "mode": 0,
+   "properties": {
+    "previewExposures": [
+     {
+      "name": "audioUI",
+      "sourceNodeId": "12",
+      "sourcePreviewName": "audioUI"
+     }
+    ]
+   },
+   "inputs": [
+    {
+     "localized_name": "images",
+     "name": "images",
+     "type": "IMAGE",
+     "link": null
+    },
+    {
+     "localized_name": "audio",
+     "name": "audio",
+     "type": "AUDIO",
+     "link": null
+    },
+    {
+     "localized_name": "fps",
+     "name": "fps",
+     "type": "FLOAT",
+     "widget": {
+      "name": "fps"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "filename_prefix",
+     "name": "filename_prefix",
+     "type": "STRING",
+     "widget": {
+      "name": "filename_prefix"
+     },
+     "link": null
+    },
+    {
+     "label": "chroma (422 = HQ, 444 = 4444)",
+     "name": "chroma_subsampling",
+     "shape": 7,
+     "type": "COMBO",
+     "widget": {
+      "name": "chroma_subsampling"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "video",
+     "name": "video",
+     "type": "VIDEO",
+     "links": []
+    }
+   ],
+   "widgets_values": [
+    24,
+    "video/BS_master",
+    "422"
+   ],
+   "widgets_values_named": {
+    "fps": 24,
+    "filename_prefix": "video/BS_master",
+    "chroma_subsampling": "422"
+   },
+   "title": "BS Output - Master Video (ProRes)"
+  }
+ ],
+ "links": [],
+ "groups": [],
+ "definitions": {
+  "subgraphs": [
+   {
+    "id": "daa0d3c4-bcb9-4ef9-88ef-bbdb9264ebe3",
+    "version": 1,
+    "state": {
+     "lastGroupId": 0,
+     "lastNodeId": 13,
+     "lastLinkId": 21,
+     "lastRerouteId": 0
+    },
+    "revision": 0,
+    "config": {},
+    "name": "BS Output - Master Video (ProRes)",
+    "inputNode": {
+     "id": -10,
+     "bounding": [
+      -195.0234375,
+      -64,
+      135.0234375,
+      128
+     ]
+    },
+    "outputNode": {
+     "id": -20,
+     "bounding": [
+      60,
+      -34,
+      128,
+      68
+     ]
+    },
+    "inputs": [
+     {
+      "id": "46c5efcd-37a7-45b3-8125-a4a7c6666777",
+      "name": "images",
+      "type": "IMAGE",
+      "linkIds": [
+       1,
+       9
+      ],
+      "localized_name": "images",
+      "pos": [
+       51,
+       24
+      ]
+     },
+     {
+      "id": "d09c0b7a-4982-470a-adde-5a7bebde84f3",
+      "name": "audio",
+      "type": "AUDIO",
+      "linkIds": [
+       2,
+       10,
+       11
+      ],
+      "localized_name": "audio",
+      "shape": 7,
+      "pos": [
+       51,
+       64
+      ]
+     },
+     {
+      "id": "d84b717f-ea10-4bf2-83f0-789295090dfb",
+      "name": "fps",
+      "type": "FLOAT",
+      "linkIds": [
+       3,
+       12
+      ],
+      "localized_name": "fps",
+      "pos": [
+       51,
+       44
+      ]
+     },
+     {
+      "id": "5f35c765-6b38-4d75-b236-fef079974159",
+      "name": "filename_prefix",
+      "type": "STRING",
+      "linkIds": [
+       4,
+       5,
+       6
+      ],
+      "localized_name": "filename_prefix",
+      "pos": [
+       51,
+       84
+      ]
+     },
+     {
+      "id": "3dc3ec1e-ecc7-4ac4-ba8b-d94f4fddbf48",
+      "name": "chroma_subsampling",
+      "type": "COMBO",
+      "linkIds": [
+       21
+      ],
+      "label": "chroma (422 = HQ, 444 = 4444)",
+      "pos": [
+       0,
+       0
+      ]
+     }
+    ],
+    "outputs": [
+     {
+      "id": "892ceba9-ee45-4f37-ab18-b1bce10eb12e",
+      "name": "video",
+      "type": "VIDEO",
+      "linkIds": [
+       8
+      ],
+      "localized_name": "video",
+      "pos": [
+       24,
+       24
+      ]
+     }
+    ],
+    "widgets": [],
+    "nodes": [
+     {
+      "id": 6,
+      "type": "CreateVideo",
+      "pos": [
+       500,
+       100
+      ],
+      "size": [
+       422.68515625,
+       174
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+       "Node name for S&R": "CreateVideo"
+      },
+      "inputs": [
+       {
+        "localized_name": "images",
+        "name": "images",
+        "type": "IMAGE",
+        "link": 1
+       },
+       {
+        "localized_name": "fps",
+        "name": "fps",
+        "type": "FLOAT",
+        "widget": {
+         "name": "fps"
+        },
+        "link": 3
+       },
+       {
+        "localized_name": "audio",
+        "name": "audio",
+        "shape": 7,
+        "type": "AUDIO",
+        "link": 2
+       },
+       {
+        "localized_name": "bit_depth",
+        "name": "bit_depth",
+        "shape": 7,
+        "type": "COMBO",
+        "widget": {
+         "name": "bit_depth"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "color_space",
+        "name": "color_space",
+        "shape": 7,
+        "type": "COMBO",
+        "widget": {
+         "name": "color_space"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "chroma_subsampling",
+        "name": "chroma_subsampling",
+        "shape": 7,
+        "type": "COMBO",
+        "widget": {
+         "name": "chroma_subsampling"
+        },
+        "link": 21
+       },
+       {
+        "localized_name": "codec",
+        "name": "codec",
+        "shape": 7,
+        "type": "COMBO",
+        "widget": {
+         "name": "codec"
+        },
+        "link": null
+       }
+      ],
+      "outputs": [
+       {
+        "localized_name": "VIDEO",
+        "name": "VIDEO",
+        "type": "VIDEO",
+        "links": [
+         7
+        ]
+       }
+      ],
+      "title": "Master: 10-bit, 422 = ProRes 422 HQ, 444 = ProRes 4444",
+      "widgets_values": [
+       24,
+       10,
+       "sRGB",
+       "422",
+       "none"
+      ],
+      "widgets_values_named": {
+       "fps": 24,
+       "bit_depth": 10,
+       "color_space": "sRGB",
+       "chroma_subsampling": "422",
+       "codec": "none"
+      }
+     },
+     {
+      "id": 7,
+      "type": "SaveVideo",
+      "pos": [
+       900,
+       100
+      ],
+      "size": [
+       270,
+       106
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "properties": {},
+      "inputs": [
+       {
+        "localized_name": "video",
+        "name": "video",
+        "type": "VIDEO",
+        "link": 7
+       },
+       {
+        "localized_name": "filename_prefix",
+        "name": "filename_prefix",
+        "type": "STRING",
+        "widget": {
+         "name": "filename_prefix"
+        },
+        "link": 4
+       },
+       {
+        "localized_name": "format",
+        "name": "format",
+        "type": "COMFY_DYNAMICCOMBO_V3",
+        "widget": {
+         "name": "format"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "codec",
+        "name": "format.codec",
+        "type": "COMFY_DYNAMICCOMBO_V3",
+        "widget": {
+         "name": "format.codec"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "codec",
+        "name": "codec",
+        "shape": 7,
+        "type": "COMFY_DYNAMICCOMBO_V3",
+        "widget": {
+         "name": "codec"
+        },
+        "link": null
+       }
+      ],
+      "outputs": [
+       {
+        "localized_name": "video",
+        "name": "video",
+        "type": "VIDEO",
+        "links": [
+         8
+        ]
+       }
+      ],
+      "title": "Save master, ProRes (mov)",
+      "widgets_values": [
+       "video/BS_master",
+       "mov",
+       "prores",
+       "auto"
+      ],
+      "widgets_values_named": {
+       "filename_prefix": "video/BS_master",
+       "format": "mov",
+       "format.codec": "prores",
+       "codec": "auto"
+      }
+     },
+     {
+      "id": 8,
+      "type": "CreateVideo",
+      "pos": [
+       500,
+       520
+      ],
+      "size": [
+       284.158203125,
+       174
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "properties": {
+       "Node name for S&R": "CreateVideo"
+      },
+      "inputs": [
+       {
+        "localized_name": "images",
+        "name": "images",
+        "type": "IMAGE",
+        "link": 9
+       },
+       {
+        "localized_name": "fps",
+        "name": "fps",
+        "type": "FLOAT",
+        "widget": {
+         "name": "fps"
+        },
+        "link": 12
+       },
+       {
+        "localized_name": "audio",
+        "name": "audio",
+        "shape": 7,
+        "type": "AUDIO",
+        "link": 10
+       },
+       {
+        "localized_name": "bit_depth",
+        "name": "bit_depth",
+        "shape": 7,
+        "type": "COMBO",
+        "widget": {
+         "name": "bit_depth"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "color_space",
+        "name": "color_space",
+        "shape": 7,
+        "type": "COMBO",
+        "widget": {
+         "name": "color_space"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "chroma_subsampling",
+        "name": "chroma_subsampling",
+        "shape": 7,
+        "type": "COMBO",
+        "widget": {
+         "name": "chroma_subsampling"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "codec",
+        "name": "codec",
+        "shape": 7,
+        "type": "COMBO",
+        "widget": {
+         "name": "codec"
+        },
+        "link": null
+       }
+      ],
+      "outputs": [
+       {
+        "localized_name": "VIDEO",
+        "name": "VIDEO",
+        "type": "VIDEO",
+        "links": [
+         15
+        ]
+       }
+      ],
+      "title": "Preview: frames and sound",
+      "widgets_values": [
+       24,
+       "auto",
+       "sRGB",
+       "auto",
+       "none"
+      ],
+      "widgets_values_named": {
+       "fps": 24,
+       "bit_depth": "auto",
+       "color_space": "sRGB",
+       "chroma_subsampling": "auto",
+       "codec": "none"
+      }
+     },
+     {
+      "id": 9,
+      "type": "StringConcatenate",
+      "pos": [
+       500,
+       780
+      ],
+      "size": [
+       400,
+       200
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "properties": {
+       "Node name for S&R": "StringConcatenate"
+      },
+      "inputs": [
+       {
+        "localized_name": "string_a",
+        "name": "string_a",
+        "type": "STRING",
+        "widget": {
+         "name": "string_a"
+        },
+        "link": 5
+       },
+       {
+        "localized_name": "string_b",
+        "name": "string_b",
+        "type": "STRING",
+        "widget": {
+         "name": "string_b"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "delimiter",
+        "name": "delimiter",
+        "type": "STRING",
+        "widget": {
+         "name": "delimiter"
+        },
+        "link": null
+       }
+      ],
+      "outputs": [
+       {
+        "localized_name": "STRING",
+        "name": "STRING",
+        "type": "STRING",
+        "links": [
+         13
+        ]
+       }
+      ],
+      "title": "Name of the preview",
+      "widgets_values": [
+       "",
+       "_preview",
+       ""
+      ],
+      "widgets_values_named": {
+       "string_a": "",
+       "string_b": "_preview",
+       "delimiter": ""
+      }
+     },
+     {
+      "id": 10,
+      "type": "SaveVideo",
+      "pos": [
+       900,
+       520
+      ],
+      "size": [
+       270,
+       154
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "properties": {},
+      "inputs": [
+       {
+        "localized_name": "video",
+        "name": "video",
+        "type": "VIDEO",
+        "link": 15
+       },
+       {
+        "localized_name": "filename_prefix",
+        "name": "filename_prefix",
+        "type": "STRING",
+        "widget": {
+         "name": "filename_prefix"
+        },
+        "link": 13
+       },
+       {
+        "localized_name": "format",
+        "name": "format",
+        "type": "COMFY_DYNAMICCOMBO_V3",
+        "widget": {
+         "name": "format"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "codec",
+        "name": "format.codec",
+        "type": "COMFY_DYNAMICCOMBO_V3",
+        "widget": {
+         "name": "format.codec"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "encoding",
+        "name": "format.codec.encoding",
+        "shape": 7,
+        "type": "COMFY_DYNAMICCOMBO_V3",
+        "widget": {
+         "name": "format.codec.encoding"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "crf",
+        "name": "format.codec.encoding.crf",
+        "type": "FLOAT",
+        "widget": {
+         "name": "format.codec.encoding.crf"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "codec",
+        "name": "codec",
+        "shape": 7,
+        "type": "COMFY_DYNAMICCOMBO_V3",
+        "widget": {
+         "name": "codec"
+        },
+        "link": null
+       }
+      ],
+      "outputs": [
+       {
+        "localized_name": "video",
+        "name": "video",
+        "type": "VIDEO",
+        "links": null
+       }
+      ],
+      "title": "Save preview, H.264 (mp4)",
+      "widgets_values": [
+       "video/ComfyUI",
+       "mp4",
+       "h264",
+       "re-encode",
+       18,
+       "auto"
+      ],
+      "widgets_values_named": {
+       "filename_prefix": "video/ComfyUI",
+       "format": "mp4",
+       "format.codec": "h264",
+       "format.codec.encoding": "re-encode",
+       "format.codec.encoding.crf": 18,
+       "codec": "auto"
+      }
+     },
+     {
+      "id": 11,
+      "type": "StringConcatenate",
+      "pos": [
+       500,
+       1000
+      ],
+      "size": [
+       400,
+       200
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "properties": {
+       "Node name for S&R": "StringConcatenate"
+      },
+      "inputs": [
+       {
+        "localized_name": "string_a",
+        "name": "string_a",
+        "type": "STRING",
+        "widget": {
+         "name": "string_a"
+        },
+        "link": 6
+       },
+       {
+        "localized_name": "string_b",
+        "name": "string_b",
+        "type": "STRING",
+        "widget": {
+         "name": "string_b"
+        },
+        "link": null
+       },
+       {
+        "localized_name": "delimiter",
+        "name": "delimiter",
+        "type": "STRING",
+        "widget": {
+         "name": "delimiter"
+        },
+        "link": null
+       }
+      ],
+      "outputs": [
+       {
+        "localized_name": "STRING",
+        "name": "STRING",
+        "type": "STRING",
+        "links": [
+         14
+        ]
+       }
+      ],
+      "title": "Name of the sound file",
+      "widgets_values": [
+       "",
+       "_audio",
+       ""
+      ],
+      "widgets_values_named": {
+       "string_a": "",
+       "string_b": "_audio",
+       "delimiter": ""
+      }
+     },
+     {
+      "id": 12,
+      "type": "SaveAudio",
+      "pos": [
+       900,
+       1000
+      ],
+      "size": [
+       329.2798828125,
+       112
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "properties": {},
+      "inputs": [
+       {
+        "localized_name": "audio",
+        "name": "audio",
+        "type": "AUDIO",
+        "link": 11
+       },
+       {
+        "localized_name": "filename_prefix",
+        "name": "filename_prefix",
+        "type": "STRING",
+        "widget": {
+         "name": "filename_prefix"
+        },
+        "link": 14
+       },
+       {
+        "localized_name": "audioUI",
+        "name": "audioUI",
+        "type": "AUDIO_UI",
+        "widget": {
+         "name": "audioUI"
+        },
+        "link": null
+       }
+      ],
+      "outputs": [
+       {
+        "localized_name": "audio",
+        "name": "audio",
+        "type": "AUDIO",
+        "links": null
+       }
+      ],
+      "title": "Save sound, lossless (FLAC)",
+      "widgets_values": [
+       "audio/ComfyUI"
+      ],
+      "widgets_values_named": {
+       "filename_prefix": "audio/ComfyUI"
+      }
+     }
+    ],
+    "groups": [],
+    "links": [
+     {
+      "id": 14,
+      "origin_id": 11,
+      "origin_slot": 0,
+      "target_id": 12,
+      "target_slot": 1,
+      "type": "STRING"
+     },
+     {
+      "id": 8,
+      "origin_id": 7,
+      "origin_slot": 0,
+      "target_id": -20,
+      "target_slot": 0,
+      "type": "VIDEO"
+     },
+     {
+      "id": 1,
+      "origin_id": -10,
+      "origin_slot": 0,
+      "target_id": 6,
+      "target_slot": 0,
+      "type": "IMAGE"
+     },
+     {
+      "id": 9,
+      "origin_id": -10,
+      "origin_slot": 0,
+      "target_id": 8,
+      "target_slot": 0,
+      "type": "IMAGE"
+     },
+     {
+      "id": 2,
+      "origin_id": -10,
+      "origin_slot": 1,
+      "target_id": 6,
+      "target_slot": 2,
+      "type": "AUDIO"
+     },
+     {
+      "id": 10,
+      "origin_id": -10,
+      "origin_slot": 1,
+      "target_id": 8,
+      "target_slot": 2,
+      "type": "AUDIO"
+     },
+     {
+      "id": 11,
+      "origin_id": -10,
+      "origin_slot": 1,
+      "target_id": 12,
+      "target_slot": 0,
+      "type": "AUDIO"
+     },
+     {
+      "id": 3,
+      "origin_id": -10,
+      "origin_slot": 2,
+      "target_id": 6,
+      "target_slot": 1,
+      "type": "FLOAT"
+     },
+     {
+      "id": 12,
+      "origin_id": -10,
+      "origin_slot": 2,
+      "target_id": 8,
+      "target_slot": 1,
+      "type": "FLOAT"
+     },
+     {
+      "id": 5,
+      "origin_id": -10,
+      "origin_slot": 3,
+      "target_id": 9,
+      "target_slot": 0,
+      "type": "STRING"
+     },
+     {
+      "id": 6,
+      "origin_id": -10,
+      "origin_slot": 3,
+      "target_id": 11,
+      "target_slot": 0,
+      "type": "STRING"
+     },
+     {
+      "id": 21,
+      "origin_id": -10,
+      "origin_slot": 4,
+      "target_id": 6,
+      "target_slot": 5,
+      "type": "COMBO"
+     },
+     {
+      "id": 7,
+      "origin_id": 6,
+      "origin_slot": 0,
+      "target_id": 7,
+      "target_slot": 0,
+      "type": "VIDEO"
+     },
+     {
+      "id": 4,
+      "origin_id": -10,
+      "origin_slot": 3,
+      "target_id": 7,
+      "target_slot": 1,
+      "type": "STRING"
+     },
+     {
+      "id": 15,
+      "origin_id": 8,
+      "origin_slot": 0,
+      "target_id": 10,
+      "target_slot": 0,
+      "type": "VIDEO"
+     },
+     {
+      "id": 13,
+      "origin_id": 9,
+      "origin_slot": 0,
+      "target_id": 10,
+      "target_slot": 1,
+      "type": "STRING"
+     }
+    ],
+    "extra": {},
+    "category": "BS Minimax Tools/Output",
+    "description": "A master video with the least compression: ProRes 422 HQ, 10-bit, in a mov. Set chroma to 444 for ProRes 4444. With it, the sound as a lossless FLAC and a light H.264 preview of the same frames."
+   }
+  ]
+ },
+ "config": {},
+ "extra": {},
+ "version": 0.4
+}
